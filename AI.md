@@ -1,7 +1,7 @@
 # AI Assistant Instructions
 
 ## Project Overview
-Prezentacja "GenAI dla Firm 2025+" - hybrydowy przewodnik wdrożenia sztucznej inteligencji w polskim biznesie. Łączy realne dane z 2025, sprawdzoną metodologię 4-etapowego wdrożenia, praktyczne techniki promptowania, aktualne regulacje prawne (AI Act obowiązujący od lutego 2025) oraz konkretne narzędzia (w tym polskie: ElevenLabs, Ramp, Syntho). Struktura modułowa pozwala na łatwe aktualizacje w przyszłości.
+Prezentacja "GenAI dla Firm" - uproszczony przewodnik dla początkujących, którzy chcą wdrożyć AI w firmie w 30 dni. Skierowana do właścicieli i managerów MŚP bez technicznego doświadczenia. Zawiera prosty framework promptowania (5 elementów), praktyczny plan wdrożenia (tydzień po tygodniu), rekomendacje narzędzi (ChatGPT, Claude, Make) oraz podstawy bezpieczeństwa (AI Act, RODO). Czas prezentacji: 60-70 minut. Celem jest przeprowadzenie uczestników od "zero" do "pierwsze wdrożenie w 30 dni".
 
 ## Architecture & Tech Stack
 <!-- List the main technologies, frameworks, and architectural patterns -->
