@@ -1,0 +1,58 @@
+# Git ignore dla projektu prezentacji AI
+
+# Pliki tymczasowe
+*.tmp
+*.temp
+*.log
+
+# Systemowe
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Edytory
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Pliki prezentacji (jeśli generowane)
+*.pptx
+*.key
+*.pdf
+exports/
+
+# Pliki multimedialne (duże)
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+videos/
+audio/
+
+# Grafiki (jeśli duże)
+*.psd
+*.ai
+*.sketch
+
+# Zależności (jeśli dodamy kiedyś)
+node_modules/
+__pycache__/
+*.pyc
+
+# Środowisko
+.env
+.env.local
+.env.*.local
+
+# Backup
+*.bak
+*.backup
+backups/
+
+# Inne
+.cache/
+dist/
+build/
